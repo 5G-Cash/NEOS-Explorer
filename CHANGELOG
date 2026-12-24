@@ -1,3 +1,6 @@
+Unreleased
+* Added SCHEDULE supply option for 5G-CASH (VGC). gettxoutsetinfo counts returned private (Sigma) coins twice
+
 1.7.4A
 * Added masternode support
 * Added SSL support (optional)
