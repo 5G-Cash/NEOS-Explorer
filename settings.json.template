@@ -194,6 +194,7 @@
   // HEAVY: retreive from heavys getsupply api call
   // BALANCES : total of all address balances
   // TXOUTSET : retreive from gettxoutsetinfo api call
+  // SCHEDULE : 5G-CASH (VGC) only. Premine plus every block reward up to the current height, see lib/vgc-supply.js
   "supply": "COINBASE",
 
   // how to acquire network hashrate
